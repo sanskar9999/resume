@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanskar Verma | AI/ML Engineer & Researcher</title>
+    <meta name="description" content="Portfolio of Sanskar Verma - AI/ML Engineer and Researcher. Specialize in LLM fine-tuning, RAG, Computer Vision, and LiDAR processing.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Glow Background Effects -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">sanskar<span>.ai</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link active">About</a></li>
+                <li><a href="#terminal" class="nav-link">Terminal</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link contact-btn">Let's Talk</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="about" class="hero-section">
+            <div class="hero-content">
+                <div class="badge">Available for Internships & Research</div>
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Sanskar Verma</span></h1>
+                <h2 class="hero-subtitle">I build <span class="typing-text"></span></h2>
+                <p class="hero-description">
+                    B.Tech CSE (AI/ML) Candidate at VIT Bhopal. Specializing in Deep Learning, Large Language Models (LLMs), Computer Vision, and LiDAR processing. Kaggle Silver Medalist and MedTech Innovator.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+                    <a href="Resume_Sanskar_Verma.pdf" class="btn btn-secondary" target="_blank">Download Resume <i class="fas fa-download"></i></a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/sanskar9999" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sanskar-verma-645630251/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:verma.sanskar@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="card-glow"></div>
+                    <div class="card-inner">
+                        <div class="code-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="file-name">agent.py</span>
+                        </div>
+                        <pre class="code-body"><code><span class="keyword">import</span> torch
+<span class="keyword">import</span> transformers
+
+<span class="keyword">class</span> <span class="class-name">AIAgent</span>(torch.nn.Module):
+    <span class="keyword">def</span> <span class="function-name">__init__</span>(self):
+        super().__init__()
+        self.brain = <span class="string">"LLM-Finetuned"</span>
+        self.skills = [
+            <span class="string">"RAG"</span>, <span class="string">"ComputerVision"</span>, 
+            <span class="string">"Time-Series"</span>, <span class="string">"LiDAR"</span>
+        ]
+        
+    <span class="keyword">def</span> <span class="function-name">innovate</span>(self, problem):
+        <span class="keyword">return</span> torch.tensor([
+            <span class="string">"Impact"</span>, <span class="string">"Accuracy"</span>, <span class="string">"Efficiency"</span>
+        ])
+
+agent = AIAgent()
+print(agent.innovate(<span class="string">"real_world"</span>))</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Terminal Section -->
+        <section id="terminal" class="terminal-section">
+            <div class="section-header">
+                <span class="section-tag">Interactive</span>
+                <h2 class="section-title">Termux Shell Mockup</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="terminal-container">
+                <div class="terminal-bar">
+                    <div class="terminal-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="terminal-title">sanskar@termux:~</div>
+                    <div class="terminal-actions">
+                        <i class="fas fa-window-minimize"></i>
+                        <i class="fas fa-window-maximize"></i>
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-line">Welcome to Sanskar's Interactive Shell!</div>
+                    <div class="terminal-line">Type <span class="cmd-text">help</span> to list available commands.</div>
+                    <div class="terminal-line input-line">
+                        <span class="prompt">sanskar@termux:~ $</span>
+                        <span class="input-container">
+                            <input type="text" id="terminal-input" autocomplete="off" autofocus>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education -->
+        <section id="experience" class="experience-section">
+            <div class="section-header">
+                <span class="section-tag">History</span>
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="tabs-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="switchTab(event, 'work')">Work Experience</button>
+                    <button class="tab-btn" onclick="switchTab(event, 'education')">Education</button>
+                </div>
+                
+                <!-- Work Tab -->
+                <div id="work" class="tab-content active">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">12/2025 - 03/2026</div>
+                            <div class="timeline-content">
+                                <h3>AI/ML Intern</h3>
+                                <h4>Indev Consultancy Pvt. Ltd.</h4>
+                                <p class="timeline-desc">
+                                    Engineered a cloud-native Retrieval-Augmented Generation (RAG) AI advisory platform using LangChain, ChatGPT API, and Meta Llama to process global agricultural data. Trained time-series machine learning models for 90-day demand forecasting and visualized data insights via Streamlit.
+                                </p>
+                                <div class="timeline-tags">
+                                    <span>LangChain</span>
+                                    <span>Llama</span>
+                                    <span>RAG</span>
+                                    <span>Streamlit</span>
+                                    <span>Time-Series</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Tab -->
+                <div id="education" class="tab-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">09/2022 - 05/2026</div>
+                            <div class="timeline-content">
+                                <h3>B.Tech in Computer Science Engineering (AI & ML)</h3>
+                                <h4>VIT Bhopal University</h4>
+                                <p class="timeline-desc">Focused on Deep Learning, NLP, Computer Vision, and Reinforcement Learning.</p>
+                                <div class="score-badge">CGPA: 8.22</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">04/2020 - 06/2021</div>
+                            <div class="timeline-content">
+                                <h3>Class 12 (Physics, Chemistry, Mathematics)</h3>
+                                <h4>Decent School, Kota</h4>
+                                <p class="timeline-desc">Prepped for engineering and advanced computing sciences.</p>
+                                <div class="score-badge">Percentage: 81.2%</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">05/2019</div>
+                            <div class="timeline-content">
+                                <h3>Class 10</h3>
+                                <h4>Stella Maris Inter College, Lucknow</h4>
+                                <div class="score-badge">Percentage: 90.2%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai-ml">AI / ML</button>
+                <button class="filter-btn" data-filter="cv">Computer Vision</button>
+                <button class="filter-btn" data-filter="nlp">NLP / LLMs</button>
+                <button class="filter-btn" data-filter="geospatial">Geospatial</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="cv ai-ml">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-search-minus project-icon-bg"></i>
+                        <span class="medal-badge"><i class="fas fa-medal"></i> Kaggle Silver</span>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Scientific Image Forgery Detection</h3>
+                        <p class="project-description">
+                            Ranked 55th globally out of 7,222 entrants in Recod.ai Challenge. Engineered a hybrid architecture combining DINOv2 for semantic anomaly detection with CNNs.
+                        </p>
+                        <div class="project-tags">
+                            <span>PyTorch</span>
+                            <span>DINOv2</span>
+                            <span>EfficientNet</span>
+                            <span>CNNs</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/sanskar9999/Scientific_Image_Forgery_Detection" target="_blank"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="ai-ml">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-heartbeat project-icon-bg"></i>
+                        <span class="award-badge"><i class="fas fa-award"></i> InCubate '25 Award</span>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">DriftGuard: Anesthetic Depth Warning</h3>
+                        <p class="project-description">
+                            AI system predicting anesthesia drift from vital signs (VitalDB). Built an LSTM model to track patients' BIS score, overcoming traditional BIS monitor lag.
+                        </p>
+                        <div class="project-tags">
+                            <span>LightGBM</span>
+                            <span>Scikit-Learn</span>
+                            <span>LSTM</span>
+                            <span>Data-Centric AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/sanskar9999/DriftGuard" target="_blank"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="geospatial ai-ml">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-globe-americas project-icon-bg"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">RuinsFinder: Archaeological Discovery</h3>
+                        <p class="project-description">
+                            LiDAR & Satellite-based pipeline for discovering Amazonian geoglyphs. Trained XGBoost (AUC 0.84) on geospatial signatures, verifying a pre-Columbian earthwork.
+                        </p>
+                        <div class="project-tags">
+                            <span>XGBoost</span>
+                            <span>Google Earth Engine</span>
+                            <span>PDAL</span>
+                            <span>LiDAR</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/sanskar9999/RuinsFinder" target="_blank"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="nlp">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-video project-icon-bg"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Natural Language Video Editor</h3>
+                        <p class="project-description">
+                            Uses LLMs to parse conversational video editing instructions into automated FFmpeg operations (trimming, color grading, playback speed control).
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>LLMs</span>
+                            <span>FFmpeg</span>
+                            <span>NLP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/sanskar9999/llm_video_editor" target="_blank"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category-card">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><span>Python</span><span class="bar"><span class="progress" style="width: 95%"></span></span></div>
+                        <div class="skill-item"><span>SQL</span><span class="bar"><span class="progress" style="width: 85%"></span></span></div>
+                        <div class="skill-item"><span>C++ (Basic)</span><span class="bar"><span class="progress" style="width: 70%"></span></span></div>
+                        <div class="skill-item"><span>JavaScript</span><span class="bar"><span class="progress" style="width: 75%"></span></span></div>
+                    </div>
+                </div>
+                
+                <div class="skill-category-card">
+                    <h3><i class="fas fa-brain"></i> Libraries & Frameworks</h3>
+                    <div class="skills-list">
+                        <div class="skill-item"><span>PyTorch & TensorFlow</span><span class="bar"><span class="progress" style="width: 90%"></span></span></div>
+                        <div class="skill-item"><span>Scikit-learn / XGBoost</span><span class="bar"><span class="progress" style="width: 92%"></span></span></div>
+                        <div class="skill-item"><span>Pandas & NumPy</span><span class="bar"><span class="progress" style="width: 95%"></span></span></div>
+                        <div class="skill-item"><span>Sentence-Transformers</span><span class="bar"><span class="progress" style="width: 80%"></span></span></div>
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <h3><i class="fas fa-sliders-h"></i> Core Competencies</h3>
+                    <div class="skills-chips">
+                        <span>Model Fine-tuning (LLMs)</span>
+                        <span>Feature Engineering</span>
+                        <span>Statistical Modeling</span>
+                        <span>Reinforcement Learning (DQN, PPO)</span>
+                        <span>Computer Vision (Segmentation, GANs)</span>
+                        <span>Generative AI (Video/Image)</span>
+                        <span>Hugging Face Transformers</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <h3><i class="fas fa-tools"></i> Developer Tools & APIs</h3>
+                    <div class="skills-chips">
+                        <span>Git</span>
+                        <span>Docker</span>
+                        <span>Kaggle</span>
+                        <span>Google Colab</span>
+                        <span>Weights & Biases (WandB)</span>
+                        <span>Linux / Termux</span>
+                        <span>Groq API</span>
+                        <span>OpenAI API</span>
+                        <span>Google Earth Engine</span>
+                        <span>PDAL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications -->
+        <section id="achievements" class="achievements-section">
+            <div class="section-header">
+                <span class="section-tag">Milestones</span>
+                <h2 class="section-title">Achievements & Certifications</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="ach-info">
+                        <h3>Hackathon Special Awardee</h3>
+                        <p>Recognized at InCubate 2025 (JIPMER & IIT Bombay) for DriftGuard MedTech project.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="ach-icon"><i class="fas fa-percentage"></i></div>
+                    <div class="ach-info">
+                        <h3>Top 0.5% Amazon ML Challenge</h3>
+                        <p>Ranked 380/77,000+ globally in predicting product prices from multi-modal inputs.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="ach-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="ach-info">
+                        <h3>ET-AI Hackathon Semi-Finalist</h3>
+                        <p>Recognized for ET-Sentinel business news parsing project in 2026.</p>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="ach-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="ach-info">
+                        <h3>NPTEL: Privacy & Social Media</h3>
+                        <p>Elite + Silver certificate for network privacy analysis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <span class="section-tag">Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out for collaborations, research opportunities, or internship roles.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>verma.sanskar@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 80090 54115</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bhopal / Kota, India</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="How can I help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Sanskar Verma. Built with HTML, CSS, and JS. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://github.com/sanskar9999" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/sanskar-verma-645630251/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:verma.sanskar@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
