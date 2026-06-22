@@ -1,5 +1,5 @@
 // Typing Effect
-const roles = ["AI/ML Engineer", "Computer Vision Specialist", "Kaggle Silver Medalist", "Research Intern"];
+const roles = ["an AI/ML Engineer", "a Computer Vision Specialist", "a Kaggle Silver Medalist", "a Research Intern"];
 let roleIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
@@ -174,7 +174,7 @@ terminalInput.addEventListener("keydown", (e) => {
         // Create static input display line
         const staticLine = document.createElement("div");
         staticLine.className = "terminal-line";
-        staticLine.innerHTML = `<span class="prompt">sanskar@termux:~ $</span> <span>${fullInput}</span>`;
+        staticLine.innerHTML = `<span class="prompt">sanskar@portfolio:~ $</span> <span>${fullInput}</span>`;
         terminalBody.insertBefore(staticLine, inputLine);
         
         // Clear input field
