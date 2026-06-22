@@ -206,3 +206,137 @@ terminalInput.addEventListener("keydown", (e) => {
 document.addEventListener("DOMContentLoaded", () => {
     type();
 });
+
+// Image Gallery Lightbox Modal Logic
+document.addEventListener("DOMContentLoaded", () => {
+    const modal = document.getElementById("gallery-modal");
+    const modalImg = document.getElementById("modal-img");
+    const modalCaption = document.getElementById("modal-caption");
+    const modalClose = document.getElementById("modal-close");
+    const modalPrev = document.getElementById("modal-prev");
+    const modalNext = document.getElementById("modal-next");
+    const modalDotsContainer = document.getElementById("modal-dots");
+
+    let currentImages = [];
+    let currentCaptions = [];
+    let currentIndex = 0;
+
+    // Open lightbox
+    const projectImgs = document.querySelectorAll(".project-img");
+    projectImgs.forEach(imgContainer => {
+        imgContainer.addEventListener("click", () => {
+            const imagesAttr = imgContainer.getAttribute("data-images");
+            const captionsAttr = imgContainer.getAttribute("data-captions");
+
+            if (imagesAttr) {
+                currentImages = imagesAttr.split(",");
+                currentCaptions = captionsAttr ? captionsAttr.split("|") : [];
+                currentIndex = 0;
+
+                openModal();
+            }
+        });
+    });
+
+    function openModal() {
+        modal.style.display = "flex";
+        // Force reflow
+        modal.offsetHeight;
+        modal.classList.add("active");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden"; // Disable background scrolling
+
+        updateImage();
+        createDots();
+    }
+
+    function closeModal() {
+        modal.classList.remove("active");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = ""; // Enable background scrolling
+        setTimeout(() => {
+            modal.style.display = "none";
+        }, 300);
+    }
+
+    function updateImage() {
+        if (currentImages.length > 0) {
+            modalImg.src = currentImages[currentIndex];
+            modalCaption.textContent = currentCaptions[currentIndex] || `Screenshot ${currentIndex + 1}`;
+            updateDots();
+        }
+    }
+
+    function nextImage() {
+        if (currentImages.length > 1) {
+            currentIndex = (currentIndex + 1) % currentImages.length;
+            updateImage();
+        }
+    }
+
+    function prevImage() {
+        if (currentImages.length > 1) {
+            currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+            updateImage();
+        }
+    }
+
+    function createDots() {
+        modalDotsContainer.innerHTML = "";
+        if (currentImages.length <= 1) return;
+
+        currentImages.forEach((_, index) => {
+            const dot = document.createElement("div");
+            dot.className = `modal-dot ${index === currentIndex ? "active" : ""}`;
+            dot.addEventListener("click", () => {
+                currentIndex = index;
+                updateImage();
+            });
+            modalDotsContainer.appendChild(dot);
+        });
+    }
+
+    function updateDots() {
+        const dots = modalDotsContainer.querySelectorAll(".modal-dot");
+        dots.forEach((dot, index) => {
+            if (index === currentIndex) {
+                dot.classList.add("active");
+            } else {
+                dot.classList.remove("active");
+            }
+        });
+    }
+
+    // Event Listeners
+    modalClose.addEventListener("click", closeModal);
+    
+    modalPrev.addEventListener("click", (e) => {
+        e.stopPropagation();
+        prevImage();
+    });
+    
+    modalNext.addEventListener("click", (e) => {
+        e.stopPropagation();
+        nextImage();
+    });
+
+    // Close on click outside image content
+    modal.addEventListener("click", (e) => {
+        if (e.target === modal || e.target.classList.contains("modal-content-wrapper")) {
+            closeModal();
+        }
+    });
+
+    // Keyboard Navigation
+    document.addEventListener("keydown", (e) => {
+        if (!modal.classList.contains("active")) return;
+
+        if (e.key === "Escape") {
+            closeModal();
+        } else if (e.key === "ArrowRight") {
+            nextImage();
+        } else if (e.key === "ArrowLeft") {
+            prevImage();
+        }
+    });
+});
